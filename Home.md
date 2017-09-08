@@ -13,6 +13,9 @@
 | FRI | Recommended requirements + Web UI with JS | Code coverage 80% | Web UI with JS +Code coverage 75% |
 | TUE |Demo 3: Extra requirements  |Demo 3: Recommended requirements  | Demo 3 : Minimum Requirements + Result filtering + Code coverage 75% + REST API +  3 – 5 DIFFERENT libraries |
 
+## Architecture
+![](https://github.com/paulstarbi/HangMan/blob/master/ArchDiagram.png)
+
 ## Kanban: 
 
 https://waffle.io/Ice94/robot
